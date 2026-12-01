@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Om – BTech CS Portfolio</title>
+<meta name="description" content="Portfolio of Om, a BTech Computer Science student at KIET Group of Institutions, Ghaziabad.">
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+
+  <aside class="side">
+    <a href="#home" class="logo">om</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" type="button">Dark mode</button>
+  </aside>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="block hero">
+      <p class="sticker">Year 1, BTech CS, KIET</p>
+      <h1>Hi, I’m Om. I build things with code.</h1>
+      <p class="lead">I’m learning web development and AI by shipping small projects and putting them on GitHub.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">See my projects</a>
+        <a class="btn alt" href="#contact">Send a message</a>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>Python</li><li>AWS S3</li></ul>
+        <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>Python</li><li>AWS S3</li></ul>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="block">
+      <div class="inner">
+        <h2>About me</h2>
+        <p>I’m a first-year BTech student who likes turning ideas into working software. Right now I’m learning the web basics and getting started with AI. <!-- EDIT: add 1–2 lines about your interests --></p>
+        <dl class="facts">
+          <dt>Studying</dt><dd>BTech, Computer Science at KIET, Ghaziabad</dd>
+          <dt>Focus</dt><dd>Web development and AI</dd>
+          <dt>Learning</dt><dd>Python, AWS, Git workflows</dd>
+          <dt>Goal</dt><dd>Build products people actually use</dd>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="block">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill">
+          <h3>Web</h3>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Tools</h3>
+          <ul class="tags"><li>Git</li><li>GitHub</li><li>VS Code</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Learning now</h3>
+          <ul class="tags"><li>Python</li><li>ML basics</li><li>AWS S3</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="block">
+      <div class="inner">
+        <h2>Education</h2>
+        <ol class="rows">
+          <li class="row">
+            <span class="year">2026–30</span>
+            <div>
+              <h3>BTech, Computer Science</h3>
+              <p class="muted">KIET Group of Institutions, Ghaziabad. First year: digital logic, programming, mathematics.</p>
+            </div>
+          </li>
+          <li class="row">
+            <span class="year">Year</span>
+            <div>
+              <h3>Class XII</h3>
+              <p class="muted">Your school name. Add your board and percentage.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="block">
+      <div class="inner">
+        <h2>Achievements</h2>
+        <ul class="checks">
+          <li>Add a competition, certificate, or rank here.</li>
+          <li>Add a course you completed, with the platform name.</li>
+          <li>Add a hackathon or club role.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="block">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project featured">
+          <h3>Personal portfolio website</h3>
+          <p>This site. Responsive layout, dark mode, form validation, hosted as a static site on Amazon S3.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>AWS S3</li></ul>
+          <a href="https://github.com/YOUR-USERNAME/personal-portfolio-website">View on GitHub</a>
+        </article>
+        <article class="project">
+          <h3>Project name</h3>
+          <p>Describe what it does in one sentence.</p>
+          <ul class="tags"><li>Tech used</li></ul>
+          <a href="https://github.com/YOUR-USERNAME/your-repo">View on GitHub</a>
+        </article>
+        <article class="project">
+          <h3>Project name</h3>
+          <p>Describe what it does in one sentence.</p>
+          <ul class="tags"><li>Tech used</li></ul>
+          <a href="https://github.com/YOUR-USERNAME/your-repo">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="block contact">
+      <div class="inner">
+        <h2>Let’s talk</h2>
+        <p>Have a project, internship, or idea? Send a message.</p>
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name">
+            <span class="err" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email">
+            <span class="err" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" maxlength="500"></textarea>
+            <div class="under">
+              <span class="err" aria-live="polite"></span>
+              <span class="count" id="count">0/500</span>
+            </div>
+          </div>
+          <button class="btn" type="submit">Send message</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Om. Built with HTML, CSS and JavaScript.</p>
+    </footer>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
